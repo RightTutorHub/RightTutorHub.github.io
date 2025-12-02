@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RIGHT TUTOR HUB, INDORE</title>
+  <meta name="description" content="Right Tutor Hub - Indore — Tutors and Parents platform. Register, schedule demo classes, and connect." />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>RIGHT TUTOR HUB, INDORE</h1>
+      <p class="tag">Tutors ● Parents ● Demo classes ● Training</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about">
+      <h2>हम क्या करते हैं</h2>
+      <p>Right Tutor Hub tutors और parents को जोड़ने का एक आसान प्लेटफॉर्म है — tutor training, demo classes और contact collection के साथ।</p>
+    </section>
+
+    <section id="for-parents" class="card">
+      <h3>Parents — Register for Tutors / Demo Class</h3>
+      <p>अपनी requirement बताइये और हमारे ट्यूटर्स से demo schedule कराइये।</p>
+
+      <!-- Google Form embed placeholder -->
+      <div class="form-embed">
+        <!-- Replace the src below with your Google Form embed link (see README) -->
+        <iframe src="https://docs.google.com/forms/d/e/YOUR_FORM_ID/viewform?embedded=true" width="640" height="700" frameborder="0" marginheight="0" marginwidth="0">लोड हो रहा है…</iframe>
+      </div>
+    </section>
+
+    <section id="for-tutors" class="card">
+      <h3>Tutors — Apply / Join</h3>
+      <p>Tutor बनने के लिए नीचे form भरें। आप training और demo देने के लिए shortlist होंगे।</p>
+
+      <form id="tutorForm">
+        <label>पूरा नाम<input type="text" name="name" required></label>
+        <label>मोबाइल नंबर<input type="tel" name="phone" required></label>
+        <label>शिक्षण विषय<input type="text" name="subject" required></label>
+        <label>शहर<input type="text" name="city" value="Indore" required></label>
+        <label>Short bio / experience<textarea name="bio"></textarea></label>
+        <button type="submit">Apply</button>
+      </form>
+
+      <p class="note">Note: यह template local-storage में contact save करता है। वास्तविक contact collection के लिए README में दी गई Google Forms / Sheets या backend निर्देशों का पालन करें।</p>
+    </section>
+
+    <section id="admin" class="card">
+      <h3>Admin — Contacts / Demo Scheduling</h3>
+      <p>Google Sheets (Google Forms के साथ) use करके आप सभी contacts और demo requests को एक जगह देख सकते हैं।</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© RIGHT TUTOR HUB, INDORE</p>
+      <p>WhatsApp: 7869334269</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
